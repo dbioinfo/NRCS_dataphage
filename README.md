@@ -104,8 +104,7 @@ This phenotype can produce 3 classes of graphical outputs from the Exploration T
 | `NMDS` | .png & .rds |
 
 
-[!WARNING]
-
-Package under active development. Distributables not yet available for Mac or Windows, but can be compiled locally using the `src/export_shinyelectron.sh` command. Docker image available upon request.
+> [!WARNING]
+> Package under active development. Distributables not yet available for Mac or Windows, but can be compiled locally using the `src/export_shinyelectron.sh` command. Docker image available upon request.
 
 
