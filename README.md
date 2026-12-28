@@ -11,7 +11,7 @@ flowchart TD
     A[(Local Data  xlsx or csv )] --> B[Automatic Data QC] 
     B <--> C(Blacklist Problematic Samples) 
     B --> D(Exploratory Analysis)
-    D --> E[/Tables (pdf or csv)/]
+    D --> E[/Tables pdf or csv/]
     D --> F[/Figures/]
     D --> G[Manual Quality Checks]
     G --> C
