@@ -12,10 +12,10 @@ flowchart TD
     B --> C(Blacklist Problematic Samples) 
     C --> B
     B --> D(Exploratory Analysis)
-    D --> E[/Tables: pdf or csv/]
-    D --> F[/Figures/]
     D --> G[Manual Quality Checks]
     G --> C
+    D --> E[/Tables: pdf or csv/]
+    D --> F[/Figures/]
 ```
 
 ## Phenotypes
