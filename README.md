@@ -8,7 +8,7 @@ This tool was built for the Pietrasiak Lab as a no-code solution to data ingesti
 
 ```mermaid
 flowchart TD
-    A[(Local Data \n(xlsx | csv) )] --> B[Automatic Data QC] 
+    A[(Local Data \n xlsx | csv )] --> B[Automatic Data QC] 
     B <--> C(Blacklist Problematic Samples) 
     B --> D(Exploratory Analysis)
     D --> E[/Tables (pdf | csv)/]
