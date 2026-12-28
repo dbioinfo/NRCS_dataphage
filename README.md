@@ -1,7 +1,7 @@
 # NRCS Data Phage
 
 <div align="center">
-  <img src="figs/dataphageicon.png" alt="dplogo" width="400">
+  <img src="figs/dataphageicon.png" alt="dplogo" width="300">
 </div>
 
 
