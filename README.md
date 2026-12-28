@@ -1,6 +1,6 @@
 # NRCS Data Phage
 
-![figs/dataphageicon.png](captext)
+![captext](figs/dataphageicon.png)
 
 This tool was built for the Pietrasiak Lab as a no-code solution to data ingestion, quality checking, and report generation. Distributables available for every OS (Windows, Mac, Linux) and require no initial set up beyond locating the correct input files with the built in file-browser. Example data cache available upon request. 
 
