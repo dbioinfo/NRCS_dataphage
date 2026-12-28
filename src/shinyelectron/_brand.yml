@@ -1,0 +1,23 @@
+color:
+  primary: "#412670"
+  background: "#101946"
+  foreground: "#34F6E1"
+
+defaults:
+  shiny:
+    theme:
+      preset: vapor 
+
+splash:
+  enabled: true
+  text: "Loading Phage Phenotype ..."
+  duration: 1500
+  background: "#101946"
+  text_color: "#34F6E1"
+  image: "./icons/dataphageicon.png"
+
+preloader:
+  message: "Loading Data Phage ..."
+  background: "#101946"
+  style: 'spinner'
+

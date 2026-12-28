@@ -1,0 +1,51 @@
+
+icon: "./icons/dataphageicon.png"
+
+
+app:
+  name: "Pietrasiask Lab Data Phage"
+  slug: "dataphage"
+  version: "1.2.0"
+
+build:
+  type: "r-shiny"
+
+window:
+  width: 2000
+  height: 1500
+
+
+splash:
+  enabled: true
+  text: "Loading Data Phage ..."
+  duration: 1500
+  background: "#101946"
+  text_color: "#34F6E1" 
+  image: "./icons/dataphageicon.png"
+
+preloader:
+  message: "Loading Phage Phenotype ..."
+  background: "#101946"
+  text_color: "#E73BB6"
+  style: 'spinner'
+
+
+
+apps:
+  - id: plfa
+    name: "PLFA"
+    description: "Phospholipid Fatty Acid Data"
+    path: "./apps/PLFA"
+    icon: "./icons/plfa.jpg"
+
+  - id: phys_crust
+    name: "Crust Physical Characteristic Data"
+    description: "Surface Roughness and Crust Stability"
+    path: "./apps/CrustPhysChar"
+    icon: "./icons/crust_rough_stab.jpg"
+
+  - id: field_data
+    name: "Field Data"
+    description: "Field Measurements of Crust Data"
+    path: "./apps/FieldData"
+    icon: "./icons/field_data.jpg"

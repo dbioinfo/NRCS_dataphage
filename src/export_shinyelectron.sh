@@ -1,0 +1,1 @@
+docker run --network=host --rm -v "$PWD":/tmp shinyelectron-builder Rscript -e 'shinyelectron::export(appdir = "src/shinyelectron", destdir = "builds/test", icon = "figs/dataphageicon.png" , runtime_strategy = "shinylive", overwrite=TRUE)'

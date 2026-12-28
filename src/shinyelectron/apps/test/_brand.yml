@@ -1,0 +1,6 @@
+splash:
+  background: "#f8fafc"
+  text_color: "#333333"
+
+preloader:
+  background: "#f8fafc"
